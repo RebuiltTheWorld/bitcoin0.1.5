@@ -21,3 +21,9 @@ license remain with the source files.
 
 Related independent publication:
 https://genesis.bittium1.com
+
+## Archived distributions
+
+- GitHub release: https://github.com/RebuiltTheWorld/bitcoin0.1.5/releases/tag/source-snapshot-9d7f175
+- Internet Archive item: https://archive.org/details/bitcoin-v0.1.5-github-source-snapshot-9d7f175
+- Internet Archive ZIP: https://archive.org/download/bitcoin-v0.1.5-github-source-snapshot-9d7f175/bitcoin0.1.5-master.zip
