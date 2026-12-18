@@ -27,3 +27,8 @@ https://genesis.bittium1.com
 - GitHub release: https://github.com/RebuiltTheWorld/bitcoin0.1.5/releases/tag/source-snapshot-9d7f175
 - Internet Archive item: https://archive.org/details/bitcoin-v0.1.5-github-source-snapshot-9d7f175
 - Internet Archive ZIP: https://archive.org/download/bitcoin-v0.1.5-github-source-snapshot-9d7f175/bitcoin0.1.5-master.zip
+
+## Wayback snapshots
+
+- Repository: https://web.archive.org/web/20261218174206/https://github.com/RebuiltTheWorld/bitcoin0.1.5
+- Release: https://web.archive.org/web/20261218174554/https://github.com/RebuiltTheWorld/bitcoin0.1.5/releases/tag/source-snapshot-9d7f175
